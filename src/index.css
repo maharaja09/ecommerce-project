@@ -1,0 +1,31 @@
+
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #00028B;
+  --color-primary-dark: #000052;
+  --color-primary-light: #C7CAFF;
+  --color-primary-tint: #F3F4FF;
+  --color-accent: #FFC933;
+  --color-accent-hover: #FFB800;
+  --font-sans: "Inter", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+@layer components {
+  .site-container {
+    @apply mx-auto w-full max-w-[95rem] px-4 sm:px-6 lg:px-8;
+  }
+}
